@@ -34,3 +34,8 @@ Navbat (FIFO), struct va vector, diskret vaqt simulyatsiyasi, statistika hisobla
 
 ## Keyingi reja
 Natijalarni grafikda chizish yoki Telegram bot qo'shish.
+
+
+
+## ESP32 simulyatsiyasi
+Wokwi: https://wokwi.com/projects/483358092589534209
