@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": -272, "left": 92, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-buzzer", "id": "bz", "top": -151.2, "left": 347.4, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "b0",
+      "top": 255.8,
+      "left": -163.2,
+      "attrs": { "color": "green", "label": "Talon olish" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "b1",
+      "top": 260,
+      "left": -50,
+      "attrs": { "color": "red", "label": "Shoshilinch" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "b2",
+      "top": 255.8,
+      "left": 57.6,
+      "attrs": { "color": "blue", "label": "1-shifokor" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "b3",
+      "top": 260,
+      "left": 170,
+      "attrs": { "color": "yellow", "label": "2-shifokor" }
+    }
+  ],
+  "connections": [
+    [ "lcd:SDA", "esp:D21", "blue", [] ],
+    [ "lcd:SCL", "esp:D22", "green", [] ],
+    [ "lcd:VCC", "esp:VIN", "red", [] ],
+    [ "lcd:GND", "esp:GND.1", "black", [] ],
+    [ "bz:2", "esp:D25", "orange", [] ],
+    [ "bz:1", "esp:GND.1", "black", [] ],
+    [ "b0:1.l", "esp:D13", "green", [] ],
+    [ "b0:2.l", "esp:GND.2", "black", [] ],
+    [ "b1:1.l", "esp:D14", "red", [] ],
+    [ "b1:2.l", "esp:GND.2", "black", [] ],
+    [ "b2:1.l", "esp:D27", "blue", [] ],
+    [ "b2:2.l", "esp:GND.2", "black", [] ],
+    [ "b3:1.l", "esp:D26", "yellow", [] ],
+    [ "b3:2.l", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
